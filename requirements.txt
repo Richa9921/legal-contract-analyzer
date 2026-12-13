@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+ollama
+python-dotenv
+requests
+python-multipart
+pdf2image
+pytesseract
+chromadb
+rank_bm25
